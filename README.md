@@ -19,7 +19,7 @@ CMPE 255 short story assignment on the data-mining topic **autoencoder-based dee
 | Visual asset | [`assets/autoencoder-clustering-hero.png`](assets/autoencoder-clustering-hero.png) | Included |
 | Slide deck PDF | [`slides/autoencoder-deep-clustering.pdf`](slides/autoencoder-deep-clustering.pdf) | Included |
 | Presentation | [Google Slides presentation](https://docs.google.com/presentation/d/1S_bBOhCdntWs8YjYUcS7BwSzMA4ppBPl-QltstOvIX8/edit?usp=sharing) | Included |
-| 10–15 minute video | [Google Drive video folder](https://drive.google.com/drive/folders/1uVAIc63xoxc3rWNatx6-6qiUO4It1J8h?usp=sharing) | Included |
+| 10–15 minute video | [YouTube presentation video](https://youtu.be/dIsaNVzWWUs?si=VjbIyEas2gshZu0f) · [Google Drive backup](https://drive.google.com/drive/folders/1uVAIc63xoxc3rWNatx6-6qiUO4It1J8h?usp=sharing) | Included |
 | Medium article URL | [Published Medium article](https://medium.com/@saiswaroopdindi1/autoencoder-based-deep-clustering-learning-a-better-space-for-data-mining-7e0d259d7db7) | Added |
 | Slides URL | [Google Slides presentation](https://docs.google.com/presentation/d/1S_bBOhCdntWs8YjYUcS7BwSzMA4ppBPl-QltstOvIX8/edit?usp=sharing) | Included |
 | Spreadsheet URL | [Approved-topic spreadsheet](https://docs.google.com/spreadsheets/d/1dgFf_VLUsn00PcexC8l3uXd5lKOSDMXS66x70DCNL_g/edit?usp=sharing) | Included |
@@ -34,7 +34,7 @@ High-dimensional data often hides its groups behind irrelevant dimensions and no
 2. Open the PDF deck and compare it with the speaker notes.
 3. Check the method taxonomy, architecture, loss trade-offs, metrics, ablation questions, and limitations.
 4. Confirm that the Medium and Google Slides links open publicly.
-5. Confirm that the final narrated video is uploaded under `video/`.
+5. Open the final narrated video from the YouTube link in the table above.
 
 ## Citation
 
